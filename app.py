@@ -1,10 +1,12 @@
 import streamlit as st
 from groq import Groq
-
+from dotenv import load_dotenv
+import os 
 # =====================
 # إعداد الـ API Key
 # =====================
-client = Groq(api_key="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")
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 # =====================
 # دالة الردود
